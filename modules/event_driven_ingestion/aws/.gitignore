@@ -1,0 +1,3 @@
+dist/
+src/packages/**/
+src/job_definition_mappings.json
